@@ -1,0 +1,22 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# Build output
+.next/
+dist/
+out/
+coverage/
+
+# Environment & database
+.env
+.env.local
+.env.development
+.env.production
+.env.test
+backend/prisma/dev.db
+
+# Misc
+.DS_Store
+Thumbs.db
